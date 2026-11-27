@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Lista de Tarefas – JavaScript</title>
+	<link rel="stylesheet" href="./Lista de Tarefas – JavaScript_files/style.css">
+</head>
+
+<body>
+	<main id="app">
+		<header>
+			<h1>Lista de Tarefas</h1>
+		</header>
+
+		<section aria-label="Adicionar tarefa">
+			<form id="task-form">
+				<input type="text" placeholder="Digite uma tarefa!" aria-label="Nova tarefa" required="">
+				<button type="submit">Registrar</button>
+			</form>
+		</section>
+
+		<section>
+			<ul id="task-list" role="list">
+				<!-- itens de tarefa serão inseridos aqui via JavaScript -->
+			</ul>
+		</section>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
